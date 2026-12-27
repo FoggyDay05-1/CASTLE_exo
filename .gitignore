@@ -1,0 +1,9 @@
+slprj/
+*.slxc
+*.asv
+*.autosave
+__pycache__/
+opensim.log
+muscles/solutions/
+analysis/per_person_tables/
+results/my_*

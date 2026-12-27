@@ -1,0 +1,29 @@
+speed,condition,people,people_matched,percent,low,high,steps_match_percent,energy_change_percent
+1.0,final design,41,17,41.5,26.8,56.1,75.3,-9.0
+1.0,small motor alone,41,0,0.0,0.0,0.0,29.9,27.4
+1.0,motor alone at 85 %,41,10,24.4,12.2,39.0,89.8,-0.4
+1.0,motor alone at 90 %,41,40,97.6,92.7,100.0,99.2,-0.4
+1.0,"final design, clutches 30 ms late",41,13,31.7,19.5,46.3,64.8,8.1
+1.0,"final design, straps 150",41,6,14.6,4.9,26.8,64.1,7.5
+1.0,"final design, rigid straps",41,26,63.4,48.8,78.0,89.9,-17.2
+0.5,final design,31,15,48.4,32.3,64.5,83.0,-4.1
+0.5,small motor alone,31,0,0.0,0.0,0.0,34.9,-17.1
+0.5,motor alone at 85 %,31,13,41.9,25.8,58.1,92.0,-0.8
+0.5,motor alone at 90 %,31,31,100.0,100.0,100.0,99.7,-1.3
+0.5,"final design, clutches 30 ms late",31,15,48.4,29.0,64.5,82.1,-4.1
+0.5,"final design, straps 150",31,12,38.7,22.6,54.8,76.8,-5.3
+0.5,"final design, rigid straps",31,22,71.0,54.8,87.1,90.8,-32.6
+1.5,final design,20,8,40.0,20.0,60.0,75.8,-22.9
+1.5,small motor alone,20,0,0.0,0.0,0.0,21.2,36.5
+1.5,motor alone at 85 %,20,4,20.0,5.0,40.0,88.0,-0.1
+1.5,motor alone at 90 %,20,20,100.0,100.0,100.0,99.7,-0.9
+1.5,"final design, clutches 30 ms late",20,4,20.0,5.0,40.0,68.4,-23.8
+1.5,"final design, straps 150",20,1,5.0,0.0,15.0,59.8,1.6
+1.5,"final design, rigid straps",20,16,80.0,60.0,95.0,89.6,-46.4
+all,final design,41,10,24.4,12.2,39.0,78.0,19.0
+all,small motor alone,41,0,0.0,0.0,0.0,41.8,49.7
+all,motor alone at 85 %,41,8,19.5,7.3,31.7,88.3,-1.2
+all,motor alone at 90 %,41,38,92.7,82.9,100.0,98.5,-1.2
+all,"final design, clutches 30 ms late",41,7,17.1,7.3,29.3,65.7,48.9
+all,"final design, straps 150",41,2,4.9,0.0,12.2,67.2,36.3
+all,"final design, rigid straps",41,22,53.7,39.0,68.3,88.8,21.0

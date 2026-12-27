@@ -1,0 +1,48 @@
+﻿part,material,quantity,total_mass_g_if_solid
+10 kg load cell,2024-T4,2,57.5
+12 V 30 RPM geared motor,12 V 30 RPM geared motor (average),2,660.0
+6 to 8 mm rigid coupling,6061-T6,2,15.0
+608 bearing,52100 steel,5,85.5
+8 mm shaft,304 stainless,2,109.0
+8 mm shaft collar,1018 steel,4,38.4
+AS5600 angle sensor,FR4,1,1.5
+Angle sensor holder,PETG,1,12.6
+Assist motor board,Birch plywood,1,506.4
+Assist spool,PETG,1,32.2
+BTS7960 motor driver,BTS7960 motor driver (average),2,132.0
+Barrel adjuster,6061-T6,4,14.7
+Brake cable outer,PVC,2,14.4
+Cable stop,PETG,3,264.3
+Clutch frame,PETG,1,82.2
+Clutch lever,PETG,1,31.5
+Clutch pivot bolt,1018 steel,1,22.2
+Clutch strip,1018 steel,1,38.4
+Crimped cable loop,304 stainless,6,5.2
+Cycle brake pad,Brake rubber,2,13.4
+Emergency stop,Emergency stop (average),1,120.0
+Extension spring,Music wire,4,16.5
+Foot block,Pine,7,222.9
+Idler bolt and spacer,1018 steel,1,73.2
+Idler nut,1018 steel,1,5.6
+Idler pulley,PETG,1,60.3
+Inner cable loop,304 stainless,5,17.9
+Knee board,Birch plywood,1,1928.9
+Knee pulley,PETG,1,261.8
+Load cell amplifier,FR4,2,5.6
+Load cell bolt,1018 steel,2,15.0
+Load cell bracket,PETG,2,101.2
+M6 eye bolt,1018 steel,2,33.6
+M6 pulley peg,1018 steel,1,16.0
+M6 stop bolt,1018 steel,2,24.3
+M6 tower post,1018 steel,8,308.0
+MG996R servo,MG996R servo (average),1,55.0
+Magnet cup,PETG,1,0.9
+Nucleo F401RE,FR4,1,28.0
+Power converter,FR4,1,6.8
+Push link,Music wire,1,1.6
+Sensor magnet,Neodymium N35,1,0.5
+Servo cradle,PETG,1,19.2
+Servo horn,PA66,1,1.0
+Top bearing plate,Birch plywood,2,311.6
+Torque arm,PETG,2,106.9
+Tower top nut,1018 steel,8,18.7
