@@ -31,7 +31,7 @@ Powered knee exoskeletons need big, expensive motors. CASTLE is a simulation stu
 
 ![Fusion renders of the wearable concept and the bench rig](docs/fusion_renders.png)
 
-<p align="center"><em>Fusion models: the wearable concept (left) and a 175-part bench rig (right). Neither is built yet.</em></p>
+<p align="center"><em>Fusion models: the wearable concept (left) and a 175-part bench rig (right).</em></p>
 
 ## How it works
 
