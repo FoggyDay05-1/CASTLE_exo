@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/CAD-Fusion-lightgrey" alt="Fusion">
 </p>
 
-![Three simulated legs walking, with the knee torque of each device below](docs/walking.gif)
+![Three simulated legs walking, with the knee torque of each device as below](docs/walking.gif)
 
 <p align="center"><em>Simscape legs above, knee torque below. For this walker, a half-size motor with springs follows the large motor almost exactly. <a href="docs/simulink_walking.mp4">Video</a></em></p>
 
